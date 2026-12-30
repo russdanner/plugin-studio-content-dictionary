@@ -1,0 +1,67 @@
+{
+  "private": true,
+  "name": "contentmodel-components",
+  "version": "1.0.0",
+  "description": "Content Model Manager Studio UI components",
+  "author": "craftercms",
+  "license": "MIT",
+  "repository": {
+    "url": "russdanner/plugin-studio-content-model",
+    "directory": "packages/contentmodel-components"
+  },
+  "main": "dist/index.js",
+  "engines": {
+    "node": ">=10"
+  },
+  "scripts": {
+    "dist": "rollup --config rollup.config.cjs",
+    "build": "tsc -p tsconfig.json",
+    "watch": "rollup --config rollup.config.cjs -w"
+  },
+  "peerDependencies": {
+    "@craftercms/studio-ui": "^4.2.2",
+    "@emotion/css": "^11.13.5",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/icons-material": "5.x || 6.x || 7.x",
+    "@mui/material": "5.x || 6.x || 7.x",
+    "query-string": "^9.1.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-draggable": "^4.4.5",
+    "react-intl": "^6.8.9",
+    "react-redux": "^9.2.0",
+    "redux": "^5.0.1",
+    "rxjs": "^7.8.2"
+  },
+  "devDependencies": {
+    "@craftercms/studio-ui": "^4.2.2",
+    "@emotion/css": "^11.13.5",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/icons-material": "5.x || 6.x || 7.x",
+    "@mui/material": "5.x || 6.x || 7.x",
+    "@rollup/plugin-commonjs": "^29.0.0",
+    "@rollup/plugin-json": "^6.1.0",
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/plugin-replace": "^6.0.3",
+    "@rollup/plugin-typescript": "^12.3.0",
+    "@types/node": "^22.13.4",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "query-string": "^9.1.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-draggable": "^4.4.5",
+    "react-intl": "^6.8.9",
+    "react-redux": "^9.2.0",
+    "redux": "^5.0.1",
+    "rollup": "^4.34.8",
+    "rollup-plugin-replace-imports-with-vars": "^1.1.0",
+    "rxjs": "^7.8.2",
+    "typescript": "^5.7.3"
+  },
+  "dependencies": {
+    "@xyflow/react": "^12.11.0"
+  }
+}

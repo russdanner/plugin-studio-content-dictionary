@@ -1,0 +1,43 @@
+<!-- A Marketplace install adds both entries. Studio's plugin copy API does not: add them to config/studio/ui.xml by hand. -->
+
+<!-- 1. Project Tools page: inside <reference id="craftercms.siteTools"><tools> -->
+<tool>
+    <title id="contentmodel.tool.title" defaultMessage="Content Model Manager"/>
+    <icon id="@mui/icons-material/AccountTreeRounded"/>
+    <url>content-model</url>
+    <widget id="org.rd.plugin.contentmodel.ContentModelTool">
+        <plugin id="org.rd.plugin.contentmodel" type="apps" name="contentmodel" file="index.js"/>
+    </widget>
+</tool>
+
+<!-- 2. Sidebar entry that opens the full-screen app: inside the <widgets> of craftercms.components.ToolsPanel -->
+<widget id="org.rd.plugin.contentmodel.OpenContentModelButton">
+    <plugin id="org.rd.plugin.contentmodel" type="apps" name="contentmodel" file="index.js"/>
+</widget>
+
+<!-- 3. Optional sidebar layout for the central project: put the plugin entry first, then PathNavigator trees for the
+     model items, and drop the Dashboard, Pages, Components, Templates and Scripts entries. Keep Static Assets and
+     Project Tools. Inside the <widgets> of craftercms.components.ToolsPanel:
+
+<widget id="org.rd.plugin.contentmodel.OpenContentModelButton">
+    <plugin id="org.rd.plugin.contentmodel" type="apps" name="contentmodel" file="index.js"/>
+</widget>
+<widget id="craftercms.components.PathNavigatorTree">
+    <configuration>
+        <id>Fields</id>
+        <label id="pathNavigatorTree.fields" defaultMessage="Fields"/>
+        <icon id="@mui/icons-material/ListAltRounded"/>
+        <rootPath>/site/content-model/fields</rootPath>
+        <locale>en</locale>
+    </configuration>
+</widget>
+<widget id="craftercms.components.PathNavigatorTree">
+    <configuration>
+        <id>Types</id>
+        <label id="pathNavigatorTree.types" defaultMessage="Types"/>
+        <icon id="craftercms.icons.Component"/>
+        <rootPath>/site/content-model/types</rootPath>
+        <locale>en</locale>
+    </configuration>
+</widget>
+-->

@@ -1,0 +1,95 @@
+# This file describes a plugin for use in CrafterCMS
+
+# The version of the format for this file
+descriptorVersion: 2
+
+# Describe the plugin
+plugin:
+  type: site
+  id: org.rd.plugin.contentmodel
+  name: Content Model Manager
+  tags:
+    - studio
+    - content-model
+    - content-types
+  version:
+    major: 1
+    minor: 0
+    patch: 0
+  description: Manage fields, fragments and content types centrally in one project, generate Studio form definitions, and copy types with their dependencies to other projects.
+  documentation: "https://github.com/russdanner/plugin-studio-content-dictionary/blob/master/README.md"
+  website:
+    name: Content Model Manager
+    url: https://github.com/russdanner/plugin-studio-content-dictionary
+  developer:
+    company:
+      name: Russ Danner
+      email: russdanner@craftercms.com
+      url: https://github.com/russdanner
+  license:
+    name: MIT
+    url: https://opensource.org/licenses/MIT
+  crafterCmsVersions:
+    - major: 5
+      minor: 0
+      patch: 0
+  crafterCmsEditions:
+    - community
+    - enterprise
+installation:
+  - type: preview-app
+    parentXpath: //reference[@id='craftercms.siteTools']
+    elementXpath: //reference[@id='craftercms.siteTools']//widget[@id='org.rd.plugin.contentmodel.ContentModelTool']
+    element:
+      name: tools
+      children:
+        - name: tool
+          children:
+            - name: title
+              attributes:
+                - name: id
+                  value: contentmodel.tool.title
+                - name: defaultMessage
+                  value: Content Model Manager
+            - name: icon
+              attributes:
+                - name: id
+                  value: "@mui/icons-material/AccountTreeRounded"
+            - name: url
+              value: content-model
+            - name: widget
+              attributes:
+                - name: id
+                  value: org.rd.plugin.contentmodel.ContentModelTool
+              children:
+                - name: plugin
+                  attributes:
+                    - name: id
+                      value: org.rd.plugin.contentmodel
+                    - name: type
+                      value: apps
+                    - name: name
+                      value: contentmodel
+                    - name: file
+                      value: index.js
+  - type: preview-app
+    parentXpath: //widget[@id='craftercms.components.ToolsPanel']/configuration
+    elementXpath: //widget[@id='craftercms.components.ToolsPanel']//widget[@id='org.rd.plugin.contentmodel.OpenContentModelButton']
+    element:
+      name: widgets
+      children:
+        - name: widget
+          attributes:
+            - name: id
+              value: org.rd.plugin.contentmodel.OpenContentModelButton
+          children:
+            - name: plugin
+              attributes:
+                - name: id
+                  value: org.rd.plugin.contentmodel
+                - name: type
+                  value: apps
+                - name: name
+                  value: contentmodel
+                - name: file
+                  value: index.js

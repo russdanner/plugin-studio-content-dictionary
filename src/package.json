@@ -1,0 +1,20 @@
+{
+  "name": "authoring-contentmodel-plugin",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": "",
+  "author": "Russ Danner",
+  "license": "MIT",
+  "private": true,
+  "packageManager": "yarn@3.2.2",
+  "workspaces": [
+    "packages/contentmodel-components"
+  ],
+  "scripts": {
+    "dist": "yarn workspace contentmodel-components dist",
+    "w:prettier": "yarn prettier --write './packages/**/*.{ts,tsx}'"
+  },
+  "dependencies": {
+    "prettier": "^3.5.3"
+  }
+}

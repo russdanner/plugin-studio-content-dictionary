@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form>
+   <title>Content Model Field</title>
+   <description>A reusable field definition managed by Content Model Manager.</description>
+   <objectType>component</objectType>
+   <content-type>/component/plugins/org/rd/plugin/contentmodel/field</content-type>
+   <imageThumbnail/>
+   <quickCreate>false</quickCreate>
+   <quickCreatePath/>
+   <properties>
+      <property>
+         <name>display-template</name>
+         <label>Display Template</label>
+         <value/>
+         <type>template</type>
+      </property>
+      <property>
+         <name>no-template-required</name>
+         <label>No Template Required</label>
+         <value>true</value>
+         <type>boolean</type>
+      </property>
+      <property>
+         <name>merge-strategy</name>
+         <label>Merge Strategy</label>
+         <value>inherit-levels</value>
+         <type>string</type>
+      </property>
+   </properties>
+   <sections>
+      <section>
+         <title>Field Definition</title>
+         <description/>
+         <defaultOpen>true</defaultOpen>
+         <fields>
+            <field>
+               <type>file-name</type>
+               <id>file-name</id>
+               <iceId/>
+               <title>File Name</title>
+               <description/>
+               <defaultValue/>
+               <help/>
+               <properties>
+                  <property><name>readonly</name><value>true</value><type>boolean</type></property>
+               </properties>
+               <constraints/>
+            </field>
+            <field>
+               <type>input</type>
+               <id>internal-name</id>
+               <iceId/>
+               <title>Internal Name</title>
+               <description/>
+               <defaultValue/>
+               <help/>
+               <properties/>
+               <constraints>
+                  <constraint><name>required</name><value>true</value><type>boolean</type></constraint>
+               </constraints>
+            </field>
+            <field>
+               <type>input</type>
+               <id>fieldId_s</id>
+               <iceId/>
+               <title>Field ID</title>
+               <description>Logical field identifier used across content types.</description>
+               <defaultValue/>
+               <help/>
+               <properties>
+                  <property><name>readonly</name><value>true</value><type>boolean</type></property>
+               </properties>
+               <constraints>
+                  <constraint><name>required</name><value>true</value><type>boolean</type></constraint>
+               </constraints>
+            </field>
+            <field>
+               <type>input</type>
+               <id>label_s</id>
+               <iceId/>
+               <title>Label</title>
+               <description>Display label shown to authors.</description>
+               <defaultValue/>
+               <help/>
+               <properties/>
+               <constraints>
+                  <constraint><name>required</name><value>true</value><type>boolean</type></constraint>
+               </constraints>
+            </field>
+            <field>
+               <type>dropdown</type>
+               <id>control_s</id>
+               <iceId/>
+               <title>Control</title>
+               <description>Studio 5 form control for this field.</description>
+               <defaultValue>input</defaultValue>
+               <help/>
+               <properties>
+                  <property><name>datasource</name><value>studioControls</value><type>datasource:item</type></property>
+                  <property><name>emptyvalue</name><value>false</value><type>boolean</type></property>
+               </properties>
+               <constraints>
+                  <constraint><name>required</name><value>true</value><type>boolean</type></constraint>
+               </constraints>
+            </field>
+            <field>
+               <type>dropdown</type>
+               <id>primitive_s</id>
+               <iceId/>
+               <title>Data Type</title>
+               <description>OpenSearch indexing type and XML postfix.</description>
+               <defaultValue>string</defaultValue>
+               <help/>
+               <properties>
+                  <property><name>datasource</name><value>primitives</value><type>datasource:item</type></property>
+                  <property><name>emptyvalue</name><value>false</value><type>boolean</type></property>
+               </properties>
+               <constraints/>
+            </field>
+            <field>
+               <type>input</type>
+               <id>xmlId_s</id>
+               <iceId/>
+               <title>XML ID (Derived)</title>
+               <description>Derived from Field ID and Data Type postfix.</description>
+               <defaultValue/>
+               <help/>
+               <properties>
+                  <property><name>readonly</name><value>true</value><type>boolean</type></property>
+               </properties>
+               <constraints/>
+            </field>
+            <field>
+               <type>textarea</type>
+               <id>description_t</id>
+               <iceId/>
+               <title>Description</title>
+               <description/>
+               <defaultValue/>
+               <help/>
+               <properties/>
+               <constraints/>
+            </field>
+            <field>
+               <type>textarea</type>
+               <id>help_t</id>
+               <iceId/>
+               <title>Help Text</title>
+               <description/>
+               <defaultValue/>
+               <help/>
+               <properties/>
+               <constraints/>
+            </field>
+            <field>
+               <type>textarea</type>
+               <id>defaultValue_s</id>
+               <iceId/>
+               <title>Default Value</title>
+               <description/>
+               <defaultValue/>
+               <help/>
+               <properties/>
+               <constraints/>
+            </field>
+            <field>
+               <type>checkbox</type>
+               <id>required_b</id>
+               <iceId/>
+               <title>Required</title>
+               <description/>
+               <defaultValue/>
+               <help/>
+               <properties/>
+               <constraints/>
+            </field>
+         </fields>
+      </section>
+      <section>
+         <title>Control Properties &amp; Constraints</title>
+         <description>Control-specific properties and validation constraints.</description>
+         <defaultOpen>true</defaultOpen>
+         <fields>
+            <field>
+               <type>org.rd.plugin.contentmodel.properties</type>
+               <id>properties_s</id>
+               <iceId/>
+               <title>Control Properties</title>
+               <description>Settings for the selected control.</description>
+               <defaultValue/>
+               <help/>
+               <plugin>
+                  <pluginId>org.rd.plugin.contentmodel</pluginId>
+                  <type>apps</type>
+                  <name>contentmodel</name>
+                  <filename>index.js</filename>
+               </plugin>
+               <properties/>
+               <constraints/>
+            </field>
+            <field>
+               <type>org.rd.plugin.contentmodel.properties</type>
+               <id>constraints_s</id>
+               <iceId/>
+               <title>Constraints</title>
+               <description>Validation settings for the selected control.</description>
+               <defaultValue/>
+               <help/>
+               <plugin>
+                  <pluginId>org.rd.plugin.contentmodel</pluginId>
+                  <type>apps</type>
+                  <name>contentmodel</name>
+                  <filename>index.js</filename>
+               </plugin>
+               <properties/>
+               <constraints/>
+            </field>
+            <field>
+               <type>org.rd.plugin.contentmodel.legacy-properties</type>
+               <id>controlProperties_o</id>
+               <iceId/>
+               <title>Stored Control Properties</title>
+               <description></description>
+               <defaultValue/>
+               <help/>
+               <plugin>
+                  <pluginId>org.rd.plugin.contentmodel</pluginId>
+                  <type>apps</type>
+                  <name>contentmodel</name>
+                  <filename>index.js</filename>
+               </plugin>
+               <properties/>
+               <constraints/>
+            </field>
+         </fields>
+      </section>
+      <section>
+         <title>Relations, Options &amp; Metadata</title>
+         <description/>
+         <defaultOpen>false</defaultOpen>
+         <fields>
+            <field>
+               <type>repeat</type>
+               <id>allowedTypes_o</id>
+               <iceId/>
+               <title>Allowed Types</title>
+               <description/>
+               <help/>
+               <properties>
+                  <property><name>minOccurs</name><value>0</value><type>string</type></property>
+                  <property><name>maxOccurs</name><value>*</value><type>string</type></property>
+               </properties>
+               <constraints/>
+               <fields>
+                  <field>
+                     <type>input</type>
+                     <id>typeId_s</id>
+                     <iceId/>
+                     <title>Type</title>
+                     <description/>
+                     <defaultValue/>
+                     <help/>
+                     <properties/>
+                     <constraints/>
+                  </field>
+               </fields>
+            </field>
+            <field>
+               <type>input</type>
+               <id>itemMode_s</id>
+               <iceId/>
+               <title>Item Mode</title>
+               <description/>
+               <defaultValue/>
+               <help/>
+               <properties/>
+               <constraints/>
+            </field>
+            <field>
+               <type>input</type>
+               <id>repoPath_s</id>
+               <iceId/>
+               <title>Repository Path</title>
+               <description/>
+               <defaultValue/>
+               <help/>
+               <properties/>
+               <constraints/>
+            </field>
+            <field>
+               <type>repeat</type>
+               <id>options_o</id>
+               <iceId/>
+               <title>Options</title>
+               <description/>
+               <help/>
+               <properties>
+                  <property><name>minOccurs</name><value>0</value><type>string</type></property>
+                  <property><name>maxOccurs</name><value>*</value><type>string</type></property>
+               </properties>
+               <constraints/>
+               <fields>
+                  <field>
+                     <type>input</type>
+                     <id>key_s</id>
+                     <iceId/>
+                     <title>Key</title>
+                     <description/>
+                     <defaultValue/>
+                     <help/>
+                     <properties/>
+                     <constraints/>
+                  </field>
+                  <field>
+                     <type>input</type>
+                     <id>value_s</id>
+                     <iceId/>
+                     <title>Value</title>
+                     <description/>
+                     <defaultValue/>
+                     <help/>
+                     <properties/>
+                     <constraints/>
+                  </field>
+               </fields>
+            </field>
+            <field>
+               <type>numeric-input</type>
+               <id>modelVersion_i</id>
+               <iceId/>
+               <title>Model Version</title>
+               <description/>
+               <defaultValue>1</defaultValue>
+               <help/>
+               <properties>
+                  <property><name>readonly</name><value>true</value><type>boolean</type></property>
+               </properties>
+               <constraints/>
+            </field>
+         </fields>
+      </section>
+   </sections>
+   <datasources>
+      <datasource>
+         <type>key-value-list</type>
+         <id>studioControls</id>
+         <title>Studio 5 Controls</title>
+         <interface>item</interface>
+         <properties>
+            <property><name>dataType</name><value>[{"value":"value","label":"","selected":false},{"value":"value_s","label":"String","selected":true}]</value><type>dropdown</type></property>
+            <property><name>options</name><value>[{&quot;key&quot;:&quot;input&quot;,&quot;value&quot;:&quot;Input (Short Text)&quot;},{&quot;key&quot;:&quot;textarea&quot;,&quot;value&quot;:&quot;Textarea (Multi-line Text)&quot;},{&quot;key&quot;:&quot;rte&quot;,&quot;value&quot;:&quot;Rich Text Editor&quot;},{&quot;key&quot;:&quot;dropdown&quot;,&quot;value&quot;:&quot;Dropdown&quot;},{&quot;key&quot;:&quot;checkbox&quot;,&quot;value&quot;:&quot;Checkbox&quot;},{&quot;key&quot;:&quot;checkbox-group&quot;,&quot;value&quot;:&quot;Checkbox Group&quot;},{&quot;key&quot;:&quot;numeric-input&quot;,&quot;value&quot;:&quot;Numeric Input&quot;},{&quot;key&quot;:&quot;date-time&quot;,&quot;value&quot;:&quot;Date / Time&quot;},{&quot;key&quot;:&quot;time&quot;,&quot;value&quot;:&quot;Time&quot;},{&quot;key&quot;:&quot;image-picker&quot;,&quot;value&quot;:&quot;Image Picker&quot;},{&quot;key&quot;:&quot;video-picker&quot;,&quot;value&quot;:&quot;Video Picker&quot;},{&quot;key&quot;:&quot;file-name&quot;,&quot;value&quot;:&quot;File Name&quot;},{&quot;key&quot;:&quot;auto-filename&quot;,&quot;value&quot;:&quot;Auto Filename&quot;},{&quot;key&quot;:&quot;internal-name&quot;,&quot;value&quot;:&quot;Internal Name&quot;},{&quot;key&quot;:&quot;node-selector&quot;,&quot;value&quot;:&quot;Item Selector&quot;},{&quot;key&quot;:&quot;repeat&quot;,&quot;value&quot;:&quot;Repeating Group&quot;},{&quot;key&quot;:&quot;link-input&quot;,&quot;value&quot;:&quot;Link Input&quot;},{&quot;key&quot;:&quot;link-textarea&quot;,&quot;value&quot;:&quot;Link Textarea&quot;},{&quot;key&quot;:&quot;page-nav-order&quot;,&quot;value&quot;:&quot;Page Order&quot;},{&quot;key&quot;:&quot;disabled&quot;,&quot;value&quot;:&quot;Disabled&quot;},{&quot;key&quot;:&quot;forcehttps&quot;,&quot;value&quot;:&quot;Force HTTPS&quot;},{&quot;key&quot;:&quot;label&quot;,&quot;value&quot;:&quot;Label&quot;},{&quot;key&quot;:&quot;linked-dropdown&quot;,&quot;value&quot;:&quot;Linked Dropdown&quot;},{&quot;key&quot;:&quot;locale-selector&quot;,&quot;value&quot;:&quot;Locale Selector&quot;},{&quot;key&quot;:&quot;transcoded-video-picker&quot;,&quot;value&quot;:&quot;Transcoded Video Picker&quot;},{&quot;key&quot;:&quot;uuid&quot;,&quot;value&quot;:&quot;UUID&quot;},{&quot;key&quot;:&quot;aws-file-upload&quot;,&quot;value&quot;:&quot;AWS File Upload&quot;},{&quot;key&quot;:&quot;box-file-upload&quot;,&quot;value&quot;:&quot;Box File Upload&quot;},{&quot;key&quot;:&quot;webdav-file-upload&quot;,&quot;value&quot;:&quot;WebDAV File Upload&quot;}]</value><type>keyValueMap</type></property>
+         </properties>
+      </datasource>
+      <datasource>
+         <type>key-value-list</type>
+         <id>primitives</id>
+         <title>Primitives</title>
+         <interface>item</interface>
+         <properties>
+            <property><name>dataType</name><value>[{"value":"value","label":"","selected":false},{"value":"value_s","label":"String","selected":true}]</value><type>dropdown</type></property>
+            <property><name>options</name><value>[{&quot;key&quot;:&quot;string&quot;,&quot;value&quot;:&quot;Keyword (string)&quot;},{&quot;key&quot;:&quot;text&quot;,&quot;value&quot;:&quot;Full-text (text)&quot;},{&quot;key&quot;:&quot;html&quot;,&quot;value&quot;:&quot;HTML (html)&quot;},{&quot;key&quot;:&quot;int&quot;,&quot;value&quot;:&quot;Integer (int)&quot;},{&quot;key&quot;:&quot;long&quot;,&quot;value&quot;:&quot;Long (long)&quot;},{&quot;key&quot;:&quot;float&quot;,&quot;value&quot;:&quot;Float (float)&quot;},{&quot;key&quot;:&quot;double&quot;,&quot;value&quot;:&quot;Double (double)&quot;},{&quot;key&quot;:&quot;boolean&quot;,&quot;value&quot;:&quot;Boolean (boolean)&quot;},{&quot;key&quot;:&quot;date&quot;,&quot;value&quot;:&quot;Date &amp; Time (date)&quot;},{&quot;key&quot;:&quot;time&quot;,&quot;value&quot;:&quot;Time (time)&quot;},{&quot;key&quot;:&quot;object&quot;,&quot;value&quot;:&quot;Structured items (object)&quot;}]</value><type>keyValueMap</type></property>
+         </properties>
+      </datasource>
+   </datasources>
+</form>

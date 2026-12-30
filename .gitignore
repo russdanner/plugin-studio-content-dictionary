@@ -1,0 +1,10 @@
+.DS_Store
+.idea
+scripts/.studio-token
+
+node_modules/
+src/.yarn/cache/
+src/.yarn/install-state.gz
+src/.yarn/unplugged/
+src/.yarn/build-state.yml
+*.log
